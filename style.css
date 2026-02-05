@@ -1,0 +1,175 @@
+  :root {
+      --normal-font-size: clamp(1em, 2.5vw, 1.3rem);
+      --heading-font-size: 8vw;
+  }
+
+  body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: #FFAFCC;
+      background: linear-gradient(167deg, rgba(255, 175, 204, 1) 0%, rgba(255, 200, 221, 1) 40%, rgba(189, 224, 254, 1) 100%);
+      height: 100vh;
+      font-size: var(--normal-font-size);
+  }
+
+  h1 {
+      text-align: center;
+      font-size: clamp(2rem, 6vw, 3rem);
+  }
+
+  .flexBox {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+  }
+
+  input {
+      font-size: var(--normal-font-size);
+  }
+
+  button {
+      padding: 8px;
+      font-size: var(--normal-font-size);
+  }
+
+  label {
+      margin-bottom: 8px;
+  }
+
+  .hidden {
+      display: none;
+  }
+
+  .btn {
+      padding: 10px 20px;
+      cursor: pointer;
+  }
+
+  #banner {
+      background: pink;
+      padding: 20px;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      display: none;
+      border-radius: 24px;
+      box-shadow: 28px 19px 17px 9px rgba(0, 0, 0, 0.22);
+      -webkit-box-shadow: 28px 19px 17px 9px rgba(0, 0, 0, 0.22);
+      -moz-box-shadow: 28px 19px 17px 9px rgba(0, 0, 0, 0.22);
+
+      width: clamp(80%, 50vw, 1000px);
+  }
+
+  #celebrate {
+      display: none;
+      font-size: 1.8em;
+      color: red;
+  }
+
+  /* Bottom watermark */
+  body::after {
+      content: "© Valentine cùng Trung";
+      position: fixed;
+      bottom: 10px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 1rem;
+      color: rgba(0, 0, 0, 0.1);
+      pointer-events: none;
+      z-index: 0;
+      width: 100%;
+  }
+
+  .form {
+      align-items: flex-start;
+      margin-inline: 16vw;
+      background-color: white;
+      padding: 40px;
+      border-radius: 24px;
+      box-shadow: 28px 19px 17px 9px rgba(0, 0, 0, 0.22);
+      -webkit-box-shadow: 28px 19px 17px 9px rgba(0, 0, 0, 0.22);
+      -moz-box-shadow: 28px 19px 17px 9px rgba(0, 0, 0, 0.22);
+  }
+
+  .radioBtn {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      column-gap: 8px;
+  }
+
+  input[type="radio"i] {
+      margin: 0;
+  }
+
+  .submitBtnWrapper {
+      width: 100%;
+      display: flex;
+      justify-content: center;
+  }
+
+  .submitBtn, #yesBtn, #noBtn {
+      padding: 12px;
+      background-color: #A2D2FF;
+      border-radius: 12px;
+      border-width: 0;
+      min-width: 100px;
+  }
+
+  #noBtn {
+      background-color: #FFAFCC;
+  }
+
+  /* Hover (mouse over) */
+  .submitBtn:hover {
+      background-color: #8EC5FF;
+      transform: translateY(-2px);
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Click / Press */
+  .submitBtn:active {
+      background-color: #6FB1FF;
+      transform: translateY(0);
+      box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Keyboard focus (important for accessibility) */
+  .submitBtn:focus-visible {
+      outline: 2px solid #4A90E2;
+      outline-offset: 2px;
+  }
+
+  #greeting2 {
+      margin-inline: 12px;
+  }
+
+  .catMeme {
+      width: 50%;
+      max-width: 1200px;
+      /* Optional: limit on large screens */
+      margin: 0 auto;
+      /* Center horizontally */
+      padding: 16px;
+      /* Breathing space */
+      box-sizing: border-box;
+      margin-top: 40px;
+      overflow: hidden;
+  }
+
+  .catMeme img {
+      width: 100%;
+      /* Fill container width */
+      height: auto;
+      /* Keep aspect ratio */
+      display: block;
+      /* Remove bottom gap */
+      border-radius: 12px;
+      /* Optional: match your buttons */
+      object-fit: contain;
+
+      transition: transform 0.3s ease;
+      transform-origin: center center;
+  }
